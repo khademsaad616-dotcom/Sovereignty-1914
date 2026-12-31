@@ -1,1 +1,78 @@
-Sovereignty 1914...</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Sovereignty 1914: Iron & Empires</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/modmenu.css">
+</head>
+<body>
+    <header id="top-bar">
+        <div class="nation-info">
+            <span id="nation-flag">🏳️</span>
+            <span id="nation-name">Select Nation</span>
+            <span id="game-date">Day 1 | Jan 1914</span>
+        </div>
+        <div class="resources">
+            <div class="res-item" title="Money">💰 <span id="res-money">10,000</span></div>
+            <div class="res-item" title="Grain">🌾 <span id="res-grain">5,000</span></div>
+            <div class="res-item" title="Iron">⚙️ <span id="res-iron">3,000</span></div>
+            <div class="res-item" title="Oil">🛢️ <span id="res-oil">2,000</span></div>
+        </div>
+        <button id="btn-mod-toggle" class="mod-btn">🛠️ MOD</button>
+    </header>
+
+    <main id="game-container">
+        <canvas id="world-map"></canvas>
+
+        <div id="province-panel" class="hidden">
+            <div class="panel-header">
+                <h3 id="prov-name">Province Name</h3>
+                <button id="close-prov-panel">✖</button>
+            </div>
+            <div class="panel-body">
+                <p>Owner: <span id="prov-owner">Neutral</span></p>
+                <p>Morale: <span id="prov-morale">75%</span> | Troops: <span id="prov-troops">10</span></p>
+                <div class="prov-actions">
+                    <button id="btn-recruit">🪖 Recruit Infantry</button>
+                    <button id="btn-build-fort">🏰 Build Fortress</button>
+                    <button id="btn-move-troops">⚔️ Move / Attack</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="mod-menu" class="hidden">
+        <div class="mod-content">
+            <div class="mod-header">
+                <h2>⚙️ Sovereign Mod Menu</h2>
+                <button id="close-mod-menu">✖</button>
+            </div>
+            <div class="mod-options">
+                <button class="mod-action" id="mod-add-resources">➕ +50,000 All Resources</button>
+                <button class="mod-action" id="mod-instant-build">⚡ Instant Build & Recruit</button>
+                <button class="mod-action" id="mod-god-morale">🔥 100% Max Morale</button>
+                <button class="mod-action" id="mod-fog-of-war">👁️ Toggle Fog of War</button>
+            </div>
+        </div>
+    </div>
+
+    <footer id="bottom-bar">
+        <div class="nav-buttons">
+            <button id="nav-diplomacy">🤝 Diplomacy</button>
+            <button id="nav-research">🔬 Research</button>
+            <button id="nav-next-turn">⏭️ Next Day</button>
+        </div>
+        <div class="copyright">
+            © 2027 Khadem Sadman Basir. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/map.js"></script>
+    <script src="js/modmenu.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
+
