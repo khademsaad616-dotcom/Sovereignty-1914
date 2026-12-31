@@ -1,1 +1,84 @@
-/* Mod Menu CSS */
+.mod-btn {
+    background: #9b2c2c;
+    color: #fff;
+    border: 1px solid #f56565;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 12px;
+    cursor: pointer;
+    box-shadow: 0 0 8px rgba(245, 101, 101, 0.4);
+}
+
+.mod-btn:hover {
+    background: #c53030;
+}
+
+#mod-menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.75);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+.mod-content {
+    background: #1a202c;
+    border: 2px solid #e53e3e;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 360px;
+    padding: 16px;
+    box-shadow: 0 10px 25px rgba(229, 62, 62, 0.3);
+}
+
+.mod-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #2d3748;
+    padding-bottom: 10px;
+    margin-bottom: 14px;
+}
+
+.mod-header h2 {
+    font-size: 18px;
+    color: #fc8181;
+}
+
+#close-mod-menu {
+    background: none;
+    border: none;
+    color: #a0aec0;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.mod-options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.mod-action {
+    background: #2d3748;
+    color: #fff;
+    border: 1px solid #4a5568;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: left;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.mod-action:hover {
+    background: #e53e3e;
+    border-color: #fc8181;
+}
